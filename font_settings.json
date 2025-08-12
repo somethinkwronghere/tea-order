@@ -1,0 +1,7 @@
+{
+    "CLIENT_NAME_SIZE": 18,
+    "DATE_SIZE": 10,
+    "ORDER_SIZE": 14,
+    "NOTE_SIZE": 12,
+    "PRICE_SIZE": 14
+}

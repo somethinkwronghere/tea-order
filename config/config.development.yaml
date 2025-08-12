@@ -1,0 +1,18 @@
+# Development Configuration Overrides
+debug: true
+
+network:
+  server_ip: '127.0.0.1'
+  client_timeout: 5
+
+ui:
+  window_width: 1000
+  window_height: 700
+  refresh_rate_ms: 500
+
+files:
+  data_directory: './dev_data'
+
+custom:
+  feature_flags:
+    advanced_logging: true
